@@ -2,27 +2,30 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1a1a2e">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>For Sayali ❤️</title>
+    <meta name="description" content="A heartfelt apology and message, made with love.">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
+
     <!-- Background Music -->
     <audio id="background-music" loop>
         <source src="music.mp3" type="audio/mpeg">
-        Your browser does not support the audio element.
     </audio>
-    
+
     <!-- Photo Display Area -->
     <div class="photo-frame hidden" id="photo-frame">
         <img src="sayali.jpg" alt="Sayali" id="sayali-photo">
-        <div class="photo-caption">You're beautiful, inside and out ✨</div>
+        <div class="photo-caption">You're beautiful ✨</div>
     </div>
 
     <!-- Floating Hearts Background -->
     <div id="hearts-container"></div>
-    
+
     <!-- Envelope Container -->
     <div class="envelope-wrapper" id="envelope-wrapper">
         <div class="envelope" id="envelope">
@@ -39,87 +42,101 @@
 
     <!-- Story Container (Hidden initially) -->
     <div class="story-container hidden" id="story-container">
+
         <!-- Scene 1: How we met -->
         <div class="scene active" id="scene1">
             <div class="content">
-                <div class="icon">📱</div>
+                <span class="icon">📱</span>
                 <h2>It all started with a swipe...</h2>
                 <p class="story-text">
-                    Hey Sayali,<br><br>
-                    Remember that day on the dating app? When I saw your profile, something felt different. 
-                    Your smile caught me off guard, and I knew I had to say hi. 
-                    That simple "Hello" changed everything for me.
+                    I opened the app on just another day,<br>
+                    But then I saw your smile and forgot what to say.<br>
+                    Your eyes held a warmth I had never seen,<br>
+                    The most beautiful profile there had ever been.<br>
+                    A simple "Hello" was all that I typed,<br>
+                    And that was the moment my whole world ignited.
                 </p>
-                <button class="next-btn" onclick="nextScene(2)">Continue ➝</button>
+                <button class="next-btn" id="btn-scene2" onclick="nextScene(2)">Continue ➝</button>
             </div>
         </div>
 
         <!-- Scene 2: The Date -->
         <div class="scene" id="scene2">
             <div class="content">
-                <div class="icon">🍽️✨</div>
+                <span class="icon">🍽️✨</span>
                 <h2>Our Beautiful Dinner</h2>
                 <p class="story-text">
-                    That dinner date was magical. The way you laughed at my silly jokes, 
-                    the way your eyes lit up when you talked about your dreams... 
-                    Time just stopped. For those few hours, it felt like the world only had us in it.
+                    We sat across the table, you and I,<br>
+                    Your laugh was softer than a lullaby.<br>
+                    The candles glowed, the hours slipped by fast,<br>
+                    I wished with all my heart the night would last.<br>
+                    The world felt small, like just us two,<br>
+                    I knew right then I only wanted you.
                 </p>
-                <button class="next-btn" onclick="nextScene(3)">Continue ➝</button>
+                <button class="next-btn" id="btn-scene3" onclick="nextScene(3)">Continue ➝</button>
             </div>
         </div>
 
         <!-- Scene 3: What Went Wrong -->
         <div class="scene" id="scene3">
             <div class="content">
-                <div class="icon">🌧️</div>
+                <span class="icon">🌧️</span>
                 <h2>When Things Went Wrong</h2>
                 <p class="story-text">
-                    But then, life happened. Unforeseen circumstances came crashing down, 
-                    and I couldn't be the person you deserved in that moment. 
-                    Seeing you upset broke my heart into a million pieces. 
-                    I hate that I caused you pain, even if unintentionally.
+                    But life came hard and I lost my way,<br>
+                    I couldn't be the person you needed that day.<br>
+                    I watched your eyes go from warm to cold,<br>
+                    A feeling more painful than I can be told.<br>
+                    I never meant to cause you a single tear,<br>
+                    Hurting you was my greatest fear.
                 </p>
-                <button class="next-btn" onclick="nextScene(4)">Continue ➝</button>
+                <button class="next-btn" id="btn-scene4" onclick="nextScene(4)">Continue ➝</button>
             </div>
         </div>
 
         <!-- Scene 4: The Apology -->
         <div class="scene" id="scene4">
             <div class="content">
-                <div class="icon">💔</div>
+                <span class="icon">💔</span>
                 <h2>I'm So Sorry, Sayali</h2>
                 <p class="story-text emotional">
-                    From the bottom of my heart, I am truly sorry.<br><br>
-                    You deserve nothing but happiness, laughter, and someone who cherishes every moment with you. 
-                    I never wanted to be the reason for your tears. 
-                    Please forgive me for not being there when you needed me most.
+                    From the bottom of my heart, I am sorry today,<br>
+                    For every wrong word and each time I strayed.<br>
+                    You deserve laughter, you deserve the sun,<br>
+                    Not the hurt that I caused when the day was done.<br>
+                    I wish I could erase all the pain that I gave,<br>
+                    Your forgiveness is the one thing I crave.
                 </p>
                 <div class="tear-drop"></div>
-                <button class="next-btn" onclick="nextScene(5)">Read More ➝</button>
+                <button class="next-btn" id="btn-scene5" onclick="nextScene(5)">Read More ➝</button>
             </div>
         </div>
 
         <!-- Scene 5: The Question -->
         <div class="scene" id="scene5">
             <div class="content">
-                <div class="icon">🤞</div>
+                <span class="icon">🤞</span>
                 <h2>Can We Try Again?</h2>
                 <p class="story-text">
-                    I know I can't change what happened, but I promise to do better. 
-                    To be better. For you.<br><br>
-                    Will you give me another chance to make you smile again?
+                    I can't undo the past, but I can try again,<br>
+                    To be the reason you smile through the rain.<br>
+                    I promise to listen, to care, and to stay,<br>
+                    To show up for you at the end of each day.<br>
+                    So please give me a chance, one more chance to start,<br>
+                    I'm asking you gently, with all of my heart.
                 </p>
-                
+
                 <div class="choice-buttons">
-                    <button class="yes-btn" onclick="handleYes()">
+                    <button class="yes-btn" id="btn-yes" onclick="handleYes()">
                         <span class="btn-icon">❤️</span> Yes, I forgive you
                     </button>
-                    <button class="no-btn" onclick="handleNo()">
+                    <button class="no-btn" id="btn-no" onclick="handleNo()">
                         <span class="btn-icon">💔</span> Not yet
                     </button>
                 </div>
             </div>
         </div>
+
     </div>
 
     <!-- Teddy Bear Sad Scene (Hidden) -->
@@ -131,12 +148,8 @@
                     <div class="ear left"></div>
                     <div class="ear right"></div>
                     <div class="face">
-                        <div class="eye left">
-                            <div class="tear"></div>
-                        </div>
-                        <div class="eye right">
-                            <div class="tear"></div>
-                        </div>
+                        <div class="eye left"><div class="tear"></div></div>
+                        <div class="eye right"><div class="tear"></div></div>
                         <div class="nose"></div>
                         <div class="mouth sad"></div>
                     </div>
@@ -148,7 +161,7 @@
                 </div>
             </div>
             <p class="sad-message">I understand... I'll wait forever if I have to. 💔</p>
-            <button class="retry-btn" onclick="resetToEnvelope()">Let me try again</button>
+            <button class="retry-btn" id="btn-retry" onclick="resetToEnvelope()">Let me try again</button>
         </div>
     </div>
 
@@ -163,7 +176,7 @@
                 Let's create more beautiful memories together! ❤️
             </p>
             <div class="whatsapp-btn-container">
-                <a href="#" class="whatsapp-btn" id="whatsapp-link" target="_blank">
+                <a href="#" class="whatsapp-btn" id="whatsapp-link" target="_blank" rel="noopener">
                     <span class="wa-icon">📱</span> Message me on WhatsApp
                 </a>
             </div>
